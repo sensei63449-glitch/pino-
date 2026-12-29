@@ -1,0 +1,8 @@
+{
+  "name": "Remix BlockRig Blueprint Studio",
+  "description": "Precision 3D BlockRig R6 character and expedition scrambler look-dev studio with orthographic blueprint verification, live pose controls, and clean Blender GLB export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
